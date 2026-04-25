@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>BMW 8 серия — Официальный сайт</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Официальный сайт BMW 8 серии: характеристики, модели, галерея и контакты.">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <h1>BMW 8 серия</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#home">Главная</a></li>
+                <li><a href="#models">Модели</a></li>
+                <li><a href="#specs">Характеристики</a></li>
+                <li><a href="#features">Особенности</a></li>
+                <li><a href="#gallery">Галерея</a></li>
+                <li><a href="#reviews">Отзывы</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="banner">
+        <h2>Добро пожаловать в мир BMW 8 серии</h2>
+        <p>Элегантность, мощь и инновации — всё в одном автомобиле.</p>
+        <button class="cta-button">Узнать больше</button>
+    </section>
+
+    <section id="models" class="models">
+        <h3>Доступные модели</h3>
+        <div class="model-card">
+            <img src="" alt="BMW 840i">
+            <h4>BMW 840i</h4>
+            <p>Мощность: 340 л.с.</p>
+            <p>Разгон 0–100 км/ч: 5.0 с</p>
+            <p>Тип кузова: купе</p>
+            <button class="details-button">Подробнее</button>
+        </div>
+        <div class="model-card">
+            <img src="https://via.placeholder.com/300x200" alt="BMW M850i">
+            <h4>BMW M850i</h4>
+            <p>Мощность: 530 л.с.</p>
+            <p>Разгон 0–100 км/ч: 3.7 с</p>
+            <p>Тип кузова: кабриолет</p>
+            <button class="details-button">Подробнее</button>
+        </div>
+        <div class="model-card">
+            <img src="https://via.placeholder.com/300x200" alt="BMW M8 Competition">
+            <h4>BMW M8 Competition</h4>
+            <p>Мощность: 625 л.с.</p>
+            <p>Разгон 0–100 км/ч: 3.2 с</p>
+            <p>Тип кузова: Gran Coupe</p>
+            <button class="details-button">Подробнее</button>
+        </div>
+    </section>
+
+    <section id="features" class="features">
+        <h3>Ключевые особенности BMW 8 серии</h3>
+        <div class="feature-list">
+            <div class="feature-item">
+                <h4>Инновационная оптика</h4>
+                <p>Лазерные фары обеспечивают освещение до 600 метров.</p>
+            </div>
+            <div class="feature-item">
+                <h4>Интеллектуальный привод</h4>
+                <p>Полный привод xDrive для максимальной устойчивости.</p>
+            </div>
+            <div class="feature-item">
+                <h4>Премиальный интерьер</h4>
+                <p>Кожаная отделка и цифровая приборная панель.</p>
+            </div>
+            <div class="feature-item">
+                <h4>Системы безопасности</h4>
+                <p>Адаптивный круиз‑контроль и ассистент парковки.</p>
+            </div>
+            <div class="feature-item">
+                <h4>Мультимедийная система</h4>
+                <p>Большой сенсорный экран и поддержка Apple CarPlay.</p>
+            </div>
+            <div class="feature-item">
+                <h4>Экономичность</h4>
+                <p>Современные двигатели с низким расходом топлива.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="reviews" class="reviews">
+        <h3>Отзывы владельцев</h3>
+        <div class="review-card">
+            <p class="review-text">«BMW 8 серии — это автомобиль мечты! Мощность и комфорт на высшем уровне.»</p>
+            <p class="review-author">— Алексей, владелец M850i</p>
+        </div>
+        <div class="review-card">
+            <p class="review-text">«Впечатлён динамикой и управляемостью. Настоящий спортивный автомобиль!»</p>
+            <p class="review-author">— Дмитрий, владелец 840i</p>
+        </div>
+        <div class="review-card">
+            <p class="review-text">«Роскошный дизайн и передовые технологии — BMW не перестаёт удивлять.»</p>
+            <p class="review-author">— Елена, владелица M8 Competition</p>
+        </div>
+        <div class="review-card">
+            <p class="review-text">«Отличный автомобиль для дальних поездок. Очень комфортный и надёжный.»</p>
+            <p class="review-author">— Сергей, владелец 840i</p>
+        </div>
+    </section>
+
+    <section id="specs" class="specs">
+        <h3>Технические характеристики</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Модель</th>
+                    <th>Двигатель</th>
+                    <th>Мощность</th>
+                    <th>Разгон (0–100)</th>
+                    <th>Макс. скорость</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>840i</td>
+                    <td>3.0 л, бензин, турбо</td>
+                    <td>340 л.с.</td>
+                    <td>5.0 с</td>
+                    <td>250 км/ч</td>
+                </tr>
+                <tr>
+                    <td>M850i</td>
+                    <td>4.4 л, бензин, битурбо</td>
+                    <td>530 л.с.</td>
+                    <td>3.7 с</td>
+                    <td>250 км/ч</td>
+                </tr>
+                <tr>
+                    <td>M8 Competition</td>
+                    <td>4.4 л, бензин, битурбо</td>
+                    <td>625 л.с.</td>
+                    <td>3.2 с</td>
+                    <td>305 км/ч</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="gallery" class="gallery">
+        <h3>Галерея изображений</h3>
+        <div class="gallery-grid">
+            <div class="gallery-item"><img src="https://cdn.kodixauto.ru/media/image/61f12fcccc435044e79d6824" alt="Вид спереди"></div>
+            <div class="gallery-item"><img src="https://yandex-images.clstorage.net/Al9Kl8400/d02dedJt/ekDtYtTa9yP0fsYgdBaL_0XMwGjlLE9uh6A_qg6AuRyUK3YS04ItpCmfKKjsAbsSIFo1gQz5RdSKkAqzoiJSTM_UyFaBnvLHhH6XZMSySl-EzZSpMR0bTxfgSjrOkw--ozkA1TUg6oM-K73ZnRX9hOHap_TuaFOBaEXNQ3Dh1grYc2_zFlt2tfWONyTX5qi8Fuwk6YXfGcyxwi0v-YOcLqIasxWGwVphzbh_nR2nvtaV-UbWXbsSUamVzqHz8LRqynOvASfItjY0DySGtoWL72fvlJsFznq8wgC_34vyfJ3R66EEV0LpYd1az12-V-y2JHgldg4bE0H6dx1TgFKlCOtD_tFk2Mb2lB-HJEf2K-8l_iY5JWxYjCMALYxLk81_IgoApKYiyuC_SP9v_NYcRzTodudeavIyOiSuYsHCBzk48y1RJjkVFWRsJ6QH1kteVtzGmKRdif8yAuxt6JDu3yEYg_bFk1nwjOgP3z4knMeVK2dHb0oQUEnmzKMBYtarSfPtUoa7NSZUPMc0NwcZbYav1Hl1HcksMXP9Dwsx_h_RahKkh6KZgKwIT47vlQ9XVxq09N_I4jMb519AMTHXudow7VKm-SR0VLwGRtU3CT2nrwRoZV5rvXNAXxyKI46t0YtwdyTTCrKsC73db5Z_Zrf5ZXasidGhqydvYyNQZvvKoZ3SBBiERpZ8Jmf1l4of1-_nipU_iqzzUnytWQB-XDCKo_VGoUqTfiqtDY8XPEUHiKc3PMjhcGr1LyCTojXJ6SDeQPbbB5aVzdXFlSX6fTa9d9gljzjdAJDc36tD7KziucC39yDqA7xqjZ5ttY9nRyiHtq_YImCr196yg3L3C8iADjMHa5eVJE8FtuXWaT9HHubbZe0b7SEzvn06kL78QntjRmRgu_LfqGys3sUOx9c61TR8WGHxqgYesqFgp4nogw0DBem1JwXdx6cGJmgtV80HqxVuK79A4Y3f-xNfc" alt="Вид сбоку"></div>
+            <div class="gallery-item"><img src="https://avatars.mds.yandex.net/get-autoru-vos/6053064/4a06f8ac0ef56d2633156d75a7f1568e/584x438" alt="Интерьер"></div>
+            <div class="gallery-item"><img src="https://avatars.mds.yandex.net/get-autoru-vos/11800037/b390c9d0decef361999f33bd264b17d2/1200x900" alt="Колёса"></div></section>
+           <section id="contact" class="contact">
+    <h3>Свяжитесь с нами</h3>
+
+    <div class="contact-container">
+        
+        <div class="contact-info">
+            <div class="contact-item">
+                <h4>Адрес</h4>
+                <p>г. Москва, ул. Автозаводская, 15</p>
+            </div>
+
+            <div class="contact-item">
+                <h4>Телефон</h4>
+                <p><a href="tel:+74941234567">+7 (494) 123‑45‑67</a></p>
+            </div>
+
+            <div class="contact-item">
+                <h4>Email</h4>
+                <p><a href="mailto:info@bmw8-series.ru">info@bmw8-series.ru</a></p>
+            </div>
+
+            <div class="contact-item">
+                <h4>Часы работы</h4>
+                <p>Пн–Пт: 9:00–20:00<br>Сб–Вс: 10:00–19:00</p>
+            </div>
+        </div>
+
+        <div class="contact-form">
+            <h4>Отправьте нам сообщение</h4>
+            <form action="#" method="POST">
+                <div class="form-group">
+                    <label for="name">Ваше имя:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Телефон:</label>
+                    <input type="tel" id="phone" name="phone">
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Сообщение:</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+
+                <button type="submit" class="submit-button">Отправить</button>
+            </form>
+        </div>
+    </div>
+    </footer>
+</section>
